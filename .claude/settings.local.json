@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(curl:*)",
+      "Bash(dig:*)",
+      "Bash(timeout:*)",
+      "Bash(nc:*)",
+      "Bash(nmap:*)",
+      "Bash(openssl s_client:*)",
+      "Bash(nslookup:*)",
+      "Bash(printf \"HEAD / HTTP/1.0\\r\\n\\r\\n\")"
+    ]
+  },
+  "enableAllProjectMcpServers": false
+}
